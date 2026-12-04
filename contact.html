@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact – Connecticot</title>
+  <meta name="description" content="Contactez l’équipe Connecticot pour toute question sur le poulailler connecté.">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <header class="header">
+    <div class="container header-inner">
+      <a href="index.html" class="logo">
+        <div class="logo-placeholder">C</div>
+        <span>Connecticot</span>
+      </a>
+      <nav class="nav" id="nav">
+        <a href="index.html">Accueil</a>
+        <a href="a-propos.html">À propos</a>
+        <a href="fonctionnalites.html">Fonctionnalités</a>
+        <a href="comment-ca-marche.html">Comment ça marche</a>
+        <a href="contact.html" class="btn-nav active">Contact</a>
+      </nav>
+      <div class="burger" id="burger" aria-label="Menu">
+        <span></span><span></span><span></span>
+      </div>
+    </div>
+  </header>
+
+  <section class="page-header">
+    <div class="container">
+      <h1>Contact</h1>
+      <p>Une question, un projet ou besoin d’informations ? Écrivez-nous.</p>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container contact-grid">
+      <div class="contact-info">
+        <h2>Parlons de votre projet</h2>
+        <p>Que vous soyez particulier ou éleveur, nous sommes à votre écoute pour vous présenter Connecticot et répondre à vos questions.</p>
+
+        <div class="contact-item">
+          <div class="icon">✉️</div>
+          <div>
+            <strong>Email</strong><br>
+            contact@connecticot.fr
+          </div>
+        </div>
+        <div class="contact-item">
+          <div class="icon">📍</div>
+          <div>
+            <strong>Localisation</strong><br>
+            France
+          </div>
+        </div>
+        <div class="contact-item">
+          <div class="icon">⏰</div>
+          <div>
+            <strong>Réponse</strong><br>
+            Sous 24 à 48 heures en général
+          </div>
+        </div>
+      </div>
+
+      <div class="contact-form">
+        <form action="#" method="post" onsubmit="return handleSubmit(event)">
+          <div class="form-group">
+            <label for="name">Nom complet</label>
+            <input type="text" id="name" name="name" required placeholder="Votre nom">
+          </div>
+          <div class="form-group">
+            <label for="email">Email</label>
+            <input type="email" id="email" name="email" required placeholder="votre@email.fr">
+          </div>
+          <div class="form-group">
+            <label for="subject">Sujet</label>
+            <select id="subject" name="subject">
+              <option value="info">Demande d’informations</option>
+              <option value="demo">Demande de démonstration</option>
+              <option value="support">Support / Question technique</option>
+              <option value="autre">Autre</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label for="message">Message</label>
+            <textarea id="message" name="message" required placeholder="Décrivez votre projet ou votre question..."></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary" style="width: 100%;">Envoyer le message</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="index.html" class="logo" style="color: white;">
+            <div class="logo-placeholder">C</div>
+            <span>Connecticot</span>
+          </a>
+          <p>Le poulailler connecté intelligent. Surveillance, automatisation et sérénité.</p>
+        </div>
+        <div>
+          <h4>Navigation</h4>
+          <ul>
+            <li><a href="index.html">Accueil</a></li>
+            <li><a href="a-propos.html">À propos</a></li>
+            <li><a href="fonctionnalites.html">Fonctionnalités</a></li>
+            <li><a href="comment-ca-marche.html">Comment ça marche</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Informations</h4>
+          <ul>
+            <li><a href="contact.html">Contact</a></li>
+            <li><a href="#">Mentions légales</a></li>
+            <li><a href="#">Politique de confidentialité</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Contact</h4>
+          <ul>
+            <li>contact@connecticot.fr</li>
+            <li>France</li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        © 2025 Connecticot. Tous droits réservés.
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
